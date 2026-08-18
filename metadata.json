@@ -1,0 +1,6 @@
+{
+  "name": "Nick's Salon Makeup Studio & Academy",
+  "description": "Ultra-premium luxury salon, makeup studio, and beauty academy website with editorial styling, hair collections, makeup studio, and interactive showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
